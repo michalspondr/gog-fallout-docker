@@ -29,4 +29,6 @@ COPY setup_fallout_2.1.0.18.exe /root/setup.exe
 
 WORKDIR /root
 
+RUN ln -sf /root/.authority /root/.Xauthority
+
 CMD ["wine", "/root/.wine/drive_c/GOG Games/Fallout/falloutw.exe"]
